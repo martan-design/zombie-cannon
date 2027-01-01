@@ -1,7 +1,7 @@
 /* counts how often a game is opened and started: two numbers per game, nothing about who */
 (() => {
   const C = window.RANKING, L = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
-  const m = /^\/zombie-cannon\/(?:([a-z]+)\/)?(?:index\.html)?$/.exec(location.pathname);
+  const m = /^\/zombie-cannon\/(?:([a-z0-9]+)\/)?(?:index\.html)?$/.exec(location.pathname);
   if (!C || !C.apiKey || !m || L('zcn_own') === '1') return;
   const g = m[1] || 'taiho', T = new Date(Date.now() + 9*36e5), day = T.getUTCFullYear()*10000 + (T.getUTCMonth() + 1)*100 + T.getUTCDate();
   const root = `projects/${C.projectId}/databases/(default)/documents`, one = (p, f) => ({ transform: { document: `${root}/${p}`, fieldTransforms: [{ fieldPath: f, increment: { integerValue: '1' } }] } });
