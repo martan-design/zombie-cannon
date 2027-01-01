@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<title>ゾンビゲーム置き場</title>
+<meta name="claude:search" content="ゾンビ君の無料ブラウザゲーム21本を1か所にまとめたページ。絵を押すとゲームが始まり、種類や新しい順で選べ、おまかせで1本を決めることもできる。遊んだゲームには済の判が押される。ゲームポータル、ゲーム一覧、ランチャー。">
+<meta name="description" content="ゾンビ君のゲームが、21本置いてあります。ぜんぶ無料、登録なし。好きなものをどうぞ。">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#1f3a2d">
+<meta property="og:type" content="website"><meta property="og:title" content="ゾンビゲーム置き場"><meta property="og:description" content="ゾンビ君のゲームが、21本置いてあります。ぜんぶ無料、登録なし。"><meta property="og:url" content="https://martan-design.github.io/zombie-cannon/games/"><meta property="og:image" content="https://martan-design.github.io/zombie-cannon/games/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=M+PLUS+Rounded+1c:wght@500;800&display=swap">
+<style>
+:root{color-scheme:light;--skin:#c3cdae;--hair:#1f3a2d;--ink:#1b2019;--red:#d3222c;--pale:#f3f5e6}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;word-break:auto-phrase;background:var(--skin);color:var(--ink);font:500 16px/1.55 "M PLUS Rounded 1c","Hiragino Maru Gothic ProN",sans-serif;overflow-x:clip}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}[hidden]{display:none!important}
+h1,h2,.big{font-family:"Dela Gothic One","Hiragino Sans",sans-serif;font-weight:400}
+.in{max-width:1240px;margin:auto;padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+header{background:var(--hair);color:var(--pale);padding-top:max(20px,env(safe-area-inset-top));padding-bottom:24px}
+h1{font-size:clamp(30px,8.6vw,54px);line-height:1.1;margin:0 0 4px}header p{margin:0 0 16px}
+#pick{display:grid;gap:14px}#pv{display:block;border-radius:14px;overflow:hidden;aspect-ratio:40/21;background:#0d1a14}#pv img,.g img{display:block;width:100%;height:100%;object-fit:cover}
+#pick h2{font-size:22px;line-height:1.25;margin:0}#pick p{margin:3px 0 12px}.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.big{display:grid;place-items:center;min-height:54px;border:0;border-radius:12px;font-size:18px;text-decoration:none;background:var(--red);color:#fff}.big.b{background:var(--pale);color:var(--ink)}.big:active{translate:0 2px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}header :focus-visible{outline-color:#fff}
+#bar{position:sticky;top:0;z-index:5;background:var(--skin);padding-block:10px}
+#tags{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding-inline:16px}#tags::-webkit-scrollbar{display:none}
+#tags button,#sort button{flex:none;min-height:44px;padding:0 16px;border:2px solid var(--ink);border-radius:22px;background:none;font-weight:800;font-size:15px}#tags [aria-pressed=true],#sort [aria-pressed=true]{background:var(--ink);color:var(--pale)}
+.row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding-block:6px 14px}.row p{margin:0;font-weight:800}#sort{display:flex;gap:8px}
+#list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px;padding-bottom:40px}
+.g{position:relative;text-decoration:none;display:block}.g .p{position:relative;border-radius:10px;aspect-ratio:40/21;overflow:hidden;background:#8d9a7c}.g b{display:block;font-weight:800;font-size:15px;line-height:1.35;margin-top:8px}.g small{display:block;font-size:13px;line-height:1.45;margin-top:2px}
+.g i{position:absolute;right:-3px;top:-9px;width:42px;height:42px;border-radius:50%;border:3px solid var(--red);color:var(--red);background:#f3f5e6e8;display:grid;place-items:center;font:400 19px/1 "Dela Gothic One",sans-serif;rotate:-14deg}
+footer{background:var(--hair);color:var(--pale);padding-block:28px max(36px,env(safe-area-inset-bottom))}footer h2{font-size:24px;margin:0 0 4px}footer p{margin:0}footer button{margin-top:12px;min-height:44px;background:none;border:0;padding:0;text-decoration:underline;font-size:14px}
+@media(hover:hover){.g:hover img{scale:1.04}.g img{transition:scale .25s}}
+@media(min-width:680px){#list{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 18px}#pick{grid-template-columns:3fr 2fr;gap:26px;align-items:center}.g b{font-size:16px}#pick h2{font-size:28px}}
+@media(min-width:1000px){#list{grid-template-columns:repeat(4,minmax(0,1fr))}#pick{grid-template-columns:13fr 10fr}#pick h2{font-size:36px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<header><div class="in"><h1>ゾンビゲーム置き場</h1><p><span id="n">21</span>本、置いてあります。ぜんぶ無料、登録なし。</p>
+<div id="pick"><a id="pv"><img id="pi" alt="" width="720" height="378"></a><div aria-live="polite"><h2 id="pt"></h2><p id="pd"></p><div class="two"><a class="big" id="go">これを遊ぶ</a><button class="big b" id="any" type="button">おまかせ</button></div></div></div></div></header>
+<main class="in"><div id="bar"><div id="tags" role="group" aria-label="種類でしぼる"></div></div>
+<div class="row"><p id="cnt"></p><div id="sort" role="group" aria-label="並べかえ" hidden><button type="button" data-s="new" aria-pressed="true">新しい順</button><button type="button" data-s="hot" aria-pressed="false">人気順</button></div></div>
+<div id="list"></div></main>
+<footer><div class="in"><h2 id="fh"></h2><p id="fp"></p><button type="button" id="rs">判を消す</button></div></footer>
+<script>{
+const B='https://martan-design.github.io/zombie-cannon/',PUB=location.hostname==='martan-design.github.io',$=i=>document.getElementById(i);
+/* id, folder, title, line, tags: s=シュール a=アクション m=1分 v=対戦, saved-score keys */
+const G=[
+['nenga','nenga/','年賀状、立つ。','作った年賀状に手足が生えて、殴り合います。','sav','zng_best'],
+['mikan','mikan/','みかん、食うか食われるか。','こたつの上のみかんに、足が生えました。60秒。','sam','zmk_best'],
+['saigo','saigo/','最後のゾンビ、仲間募集。','残り1人。日の出までに、噛んで増やします。60秒。','am','zlz_best'],
+['kaiken','kaiken/','ゾンビ、謝罪会見。','頭を下げるだけ。何の謝罪かは、だれも知りません。','s','zsk_best'],
+['issen','issen/','サムライゾンビの一閃。','投げられた物を、真っ二つ。スマホは斬らないこと。45秒。','am','zss_best'],
+['last','last/','最後の一撃。','1発当てれば、勝ち。当たれば。60秒。','am','zls_best'],
+['hito','hito/','ヒトゾンビ','8人の中に、2体います。最大8人で遊べます。','v',''],
+['super','super/','スーパーゾンビ君の1日','世界を救う用事が、だいたいしょうもない。','s','zsz_best'],
+['hero','hero/','主人公が強すぎる。','あなたは、やられる側のゾンビです。','a','zhr_best'],
+['homework','homework/','ゾンビ君、宿題しなさい。','お母さんの足音がしたら、ゲーム機を隠す。','s','zhw_best'],
+['ichigeki','ichigeki/','厨二病全開 ゾンビの一撃','それらしい台詞を叫ぶと、学校が消し飛びます。','s','zch_best'],
+['slot','slot/','スロット ゾンビ君','首が飛んだら、当たり。お金は使いません。','','zsl_best'],
+['date','date/','ゾンビくんの初デート','こわいのに、平然としてください。','s','zdt_best'],
+['ippatsu','ippatsu/','ゾンビ一発芸グランプリ','持ち時間は1分。大事なのは、間です。','sm','zgp_best'],
+['kokuhaku','kokuhaku/','ゾンビの告白','首が落ちても、好きです。','s','zkk_best'],
+['regi','regi/','ゾンビのセルフレジ','カエル、戦車、自分の左腕。ピッとしてください。','s','zsr_best'],
+['head','head/','首ぶん投げゾンビ','ブランコから、自分の頭を投げます。','s','zhd_best'],
+['breath','breath/','息をとめろ 3D','ロッカーの中。聞かれている間は、吸わないこと。','a','zl3_best'],
+['girl','girl/','ゾンビガール大脱走','ギリギリまで引きつけて、かわす。','a','zgr_best'],
+['katsuo','katsuo/','ゾンビ鰹節','20秒、ひたすら削ります。','sm','zkb_best'],
+['taiho','','ゾンビ大砲','七面鳥も、玉座も、コンテナ船も飛ばします。','a','zcn_best']];
+const T=[['','すべて'],['s','シュール'],['a','アクション'],['m','1分で終わる'],['v','対戦']];
+const ls=(k,v)=>{try{return v===undefined?localStorage.getItem(k):localStorage.setItem(k,v)}catch(e){return null}};
+let done=new Set((ls('zhub_p')||'').split(',').filter(Boolean)),off=ls('zhub_r')==='1',tag='',sort='new',hot=null,cur=null,tm=0;
+const played=g=>done.has(g[0])||(!off&&g[5]&&+ls(g[5])>0);
+const link=(a,g)=>{a.href=B+g[1];if(!PUB){a.target='_blank';a.rel='noopener'}a.dataset.g=g[0]};
+const set=g=>{cur=g;$('pi').src='t/'+g[0]+'.webp';$('pi').alt=g[2];$('pt').textContent=g[2];$('pd').textContent=g[3];link($('pv'),g);link($('go'),g)};
+function draw(){
+  $('tags').replaceChildren(...T.map(([k,n])=>{const b=document.createElement('button');b.type='button';b.textContent=n;b.setAttribute('aria-pressed',k===tag);b.onclick=()=>{tag=k;draw();const y=document.querySelector('main').offsetTop;if(scrollY>y)scrollTo(0,y)};return b}));
+  let L=G.filter(g=>g[4].includes(tag));if(sort==='hot'&&hot)L=L.slice().sort((a,b)=>(hot[b[0]]||0)-(hot[a[0]]||0));
+  $('cnt').textContent=L.length+'本';
+  $('list').replaceChildren(...L.map((g,i)=>{const a=document.createElement('a');a.className='g';link(a,g);a.innerHTML='<div class="p"><img width="720" height="378" alt=""></div><b></b><small></small>';const m=a.querySelector('img');m.loading=i<6?'eager':'lazy';m.src='t/'+g[0]+'.webp';a.querySelector('b').textContent=g[2];a.querySelector('small').textContent=g[3];if(played(g)){const s=document.createElement('i');s.textContent='済';s.title='遊びました';a.append(s)}return a}));
+  const n=G.filter(played).length;$('fh').textContent=n<G.length?`${G.length}本中、${n}本`:'全部、遊びました。';$('fp').textContent=n?n<G.length?'遊んだものには、済の判が押されます。':'ご苦労さまです。ほかにすることは、ありませんか。':'まだ、何も遊んでいません。ゆっくりどうぞ。';$('rs').hidden=!n;
+}
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-g]');if(a){done.add(a.dataset.g);ls('zhub_p',[...done].join(','));setTimeout(draw,400)}});
+$('any').onclick=()=>{clearTimeout(tm);const P=G.filter(g=>!played(g)&&g!==cur),Q=P.length?P:G.filter(g=>g!==cur),end=Q[Math.random()*Q.length|0];if(matchMedia('(prefers-reduced-motion:reduce)').matches)return set(end);let k=0;const f=()=>{if(k++>=13)return set(end);set(G[(k*5+3)%G.length]);tm=setTimeout(f,55+k*k*1.5)};f()};
+$('rs').onclick=()=>{done.clear();off=true;ls('zhub_p','');ls('zhub_r','1');draw()};
+for(const b of $('sort').children)b.onclick=()=>{sort=b.dataset.s;for(const c of $('sort').children)c.setAttribute('aria-pressed',c===b);draw()};
+addEventListener('pageshow',()=>{done=new Set((ls('zhub_p')||'').split(',').filter(Boolean));draw()});
+$('n').textContent=G.length;set(G[0]);draw();
+for(const g of G){const i=new Image();i.src='t/'+g[0]+'.webp'}
+if(PUB){const s=document.createElement('script');s.src='../config.js';s.onload=async()=>{try{const C=window.RANKING,r=await(await fetch(`https://firestore.googleapis.com/v1/projects/${C.projectId}/databases/(default)/documents/plays?pageSize=100&key=${C.apiKey}`)).json(),h={};for(const d of r.documents||[])h[d.name.split('/').pop()]=+(d.fields.p?.integerValue||0);if(Object.keys(h).length>2){hot=h;$('sort').hidden=false}}catch(e){}};document.head.append(s)}
+}</script></body></html>
