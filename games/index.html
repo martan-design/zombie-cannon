@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">
 <title>ゾンビゲーム置き場</title>
-<meta name="claude:search" content="ゾンビ君の無料ブラウザゲーム22本を1か所にまとめたページ。絵を押すとゲームが始まり、種類や新しい順で選べ、おまかせで1本を決めることもできる。遊んだゲームには済の判が押される。ゲームポータル、ゲーム一覧、ランチャー。">
-<meta name="description" content="ゾンビ君のゲームが、22本置いてあります。ぜんぶ無料、登録なし。好きなものをどうぞ。">
+<meta name="claude:search" content="ゾンビ君の無料ブラウザゲーム23本を1か所にまとめたページ。絵を押すとゲームが始まり、種類や新しい順で選べ、おまかせで1本を決めることもできる。遊んだゲームには済の判が押される。ゲームポータル、ゲーム一覧、ランチャー。">
+<meta name="description" content="ゾンビ君のゲームが、23本置いてあります。ぜんぶ無料、登録なし。好きなものをどうぞ。">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#1f3a2d">
-<meta property="og:type" content="website"><meta property="og:title" content="ゾンビゲーム置き場"><meta property="og:description" content="ゾンビ君のゲームが、22本置いてあります。ぜんぶ無料、登録なし。"><meta property="og:url" content="https://martan-design.github.io/zombie-cannon/games/"><meta property="og:image" content="https://martan-design.github.io/zombie-cannon/games/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website"><meta property="og:title" content="ゾンビゲーム置き場"><meta property="og:description" content="ゾンビ君のゲームが、23本置いてあります。ぜんぶ無料、登録なし。"><meta property="og:url" content="https://martan-design.github.io/zombie-cannon/games/"><meta property="og:image" content="https://martan-design.github.io/zombie-cannon/games/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=M+PLUS+Rounded+1c:wght@500;800&display=swap">
 <style>
@@ -33,7 +33,7 @@ footer{background:var(--hair);color:var(--pale);padding-block:28px max(36px,env(
 @media(min-width:1000px){#list{grid-template-columns:repeat(4,minmax(0,1fr))}#pick{grid-template-columns:13fr 10fr}#pick h2{font-size:36px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
-<header><div class="in"><h1>ゾンビゲーム置き場</h1><p><span id="n">22</span>本、置いてあります。ぜんぶ無料、登録なし。</p>
+<header><div class="in"><h1>ゾンビゲーム置き場</h1><p><span id="n">23</span>本、置いてあります。ぜんぶ無料、登録なし。</p>
 <div id="pick"><a id="pv"><img id="pi" alt="" width="720" height="378"></a><div aria-live="polite"><h2 id="pt"></h2><p id="pd"></p><div class="two"><a class="big" id="go">これを遊ぶ</a><button class="big b" id="any" type="button">おまかせ</button></div></div></div></div></header>
 <main class="in"><div id="bar"><div id="tags" role="group" aria-label="種類でしぼる"></div></div>
 <div class="row"><p id="cnt"></p><div id="sort" role="group" aria-label="並べかえ" hidden><button type="button" data-s="new" aria-pressed="true">新しい順</button><button type="button" data-s="hot" aria-pressed="false">人気順</button></div></div>
@@ -43,6 +43,7 @@ footer{background:var(--hair);color:var(--pale);padding-block:28px max(36px,env(
 const B='https://martan-design.github.io/zombie-cannon/',PUB=location.hostname==='martan-design.github.io',$=i=>document.getElementById(i);
 /* id, folder, title, line, tags: s=シュール a=アクション m=1分 v=対戦, saved-score keys */
 const G=[
+['ice','ice/','ゾンビアイス、何段まで積めるか？','変な味のアイスを、タップで積むだけ。商店街から、宇宙の先まで。','sm','zic_best'],
 ['n1','n1/','N-1グランプリ','一番長く寝た者が、優勝。悪夢と目覚ましに、耐えます。','s','znn_best'],
 ['nenga','nenga/','年賀状、立つ。','作った年賀状に手足が生えて、殴り合います。','sav','zng_best'],
 ['mikan','mikan/','みかん、食うか食われるか。','こたつの上のみかんに、足が生えました。60秒。','sam','zmk_best'],
